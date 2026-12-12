@@ -1,6 +1,15 @@
-# ClearMark — Watermark Remover Studio
+# ClearMark — Remove Gemini & Google Flow (Veo) Watermarks Locally
 
-**Remove visible corner watermarks from your own AI-generated images and MP4 videos — 100% locally in your browser. No uploads, no cloud, no blurry patches.**
+**Remove visible Gemini sparkle image watermarks (PNG, JPG, WebP) and Google Flow / Veo MP4 video watermarks — 100% locally in Chrome. Works with Google Gemini, Google AI Studio, Google Flow (GG Flow), and Google Labs Flow. Zero uploads, zero blur.**
+
+> **What does ClearMark remove?**
+> - ✅ **Google Gemini** image watermark (the four-point sparkle on Gemini / Nano Banana output)
+> - ✅ **Google AI Studio** image watermark (Imagen output)
+> - ✅ **Google Flow** video watermark (GG Flow / Google Labs Flow)
+> - ✅ **Google Veo** video watermark (the Veo wordmark burned into Flow-generated MP4s)
+> - ✅ **Google Labs** Flow FX media
+
+Works on any AI-generated **PNG, JPG, WebP** image and **MP4 (H.264)** video — up to 4K / 60fps.
 
 [![Website](https://img.shields.io/badge/Website-clearmark.ggff.net-564ee6?style=for-the-badge)](https://clearmark.ggff.net)
 [![Version](https://img.shields.io/badge/Version-1.0.0-4238c2?style=for-the-badge)](../../releases)
@@ -32,7 +41,7 @@
 
 ## What ClearMark does
 
-**ClearMark Studio** is a Chrome Extension (Manifest V3) plus an optional cloud account layer that removes **visible corner overlays** from media *you generated yourself* — the four-point **Gemini sparkle** on AI images (PNG, JPG, WebP) and the **Veo / GG Flow wordmark** burned into **Google Flow** MP4 videos.
+**ClearMark Studio** is a Chrome Extension (Manifest V3) plus an optional cloud account layer that removes **visible corner overlays** from media *you generated yourself* — the four-point **Gemini sparkle** on Google Gemini / AI Studio images (PNG, JPG, WebP) and the **Veo / GG Flow wordmark** burned into **Google Flow (Google Labs Flow)** MP4 videos.
 
 Unlike online watermark removers, ClearMark never uploads your media anywhere. Every decode, detection and pixel rebuild happens inside your own browser tab using **Reverse Alpha Blending** mathematics and the native **WebCodecs** API. Your files and filenames never leave your device.
 
@@ -44,10 +53,20 @@ The result is a **faithful restoration of the original pixels underneath the ove
 
 ## Supported watermarks
 
-| Media type | Overlay | Formats |
-| --- | --- | --- |
-| **Images** | Gemini four-point sparkle (semi-transparent corner mark) | PNG, JPG / JPEG, WebP — any resolution |
-| **Videos** | Veo / GG Flow wordmark on Google Flow output | MP4 (H.264) up to 4K / 60fps, original AAC audio preserved |
+| Platform / product | Website | Watermark removed | Format handled |
+| --- | --- | --- | --- |
+| **Google Gemini** (incl. Nano Banana images) | `gemini.google.com` | Four-point Gemini **sparkle** (semi-transparent corner mark) | PNG, JPG / JPEG, WebP — any resolution |
+| **Google AI Studio** (Imagen) | `aistudio.google.com` | Google **sparkle** image watermark | PNG, JPG / JPEG, WebP — any resolution |
+| **Google Flow** (GG Flow / Google Labs Flow) | `flow.google.com`, `labs.google` | **Veo / GG Flow wordmark** burned into the rendered video | MP4 (H.264) up to 4K / 60fps, original AAC audio preserved |
+| **Google Veo** video output | via Google Flow | **Veo** wordmark overlay | MP4 (H.264) up to 4K / 60fps |
+
+> Also works on local files you drag into the Studio — you are not required to open those sites.
+
+### Watermark → tool mapping (short version)
+
+- **Remove Gemini watermark** → images from `gemini.google.com` (+ Gemini in AI Studio)
+- **Remove Google Flow watermark** → MP4 videos from `flow.google.com` / `labs.google`
+- **Remove Veo watermark** → the Veo wordmark on Google Flow / Labs rendered MP4s
 
 ---
 
